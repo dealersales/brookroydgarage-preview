@@ -807,7 +807,7 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     letter-spacing: .18em;
     text-transform: uppercase;
     margin-top: .9rem;
-    color: var(--ph-brass-lt) !important;
+    color: #c8eccd !important;
     opacity: 1 !important;
 }
 
@@ -1058,3 +1058,96 @@ a.reset-btn,
 .ph-cta-band .ph-eyebrow:before { background: #c8eccd; }
 
 .ph-cta-band .ph-eyebrow { text-shadow: 0 1px 8px rgba(0, 0, 0, .85); }
+
+/* ── Servicing & MOT ─────────────────────────────────────────────────────── */
+.ph-svc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.ph-svc-card {
+    display: flex; flex-direction: column; height: 100%;
+    background: #fff; border: 1px solid var(--ph-line);
+    padding: 1.9rem 1.8rem; text-decoration: none; color: inherit;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.ph-svc-card:hover { border-color: var(--ph-brass); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(17,17,20,.07); }
+.ph-svc-card .ico {
+    width: 46px; height: 46px; display: inline-flex; align-items: center; justify-content: center;
+    background: rgba(33,127,53,.08); color: var(--ph-brass); font-size: 1.15rem; margin-bottom: 1.1rem;
+}
+.ph-svc-card h3 { font-family: var(--ph-display); font-size: 1.32rem; line-height: 1.2; margin: 0 0 .6rem; }
+.ph-svc-card p { color: var(--ph-muted); font-size: .94rem; line-height: 1.6; margin: 0 0 1.2rem; }
+.ph-svc-card .more { margin-top: auto; font-size: .72rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; color: var(--ph-brass); }
+.ph-svc-card .more i { margin-left: .35rem; transition: transform .2s ease; }
+.ph-svc-card:hover .more i { transform: translateX(3px); }
+
+.ph-svc-feature {
+    display: grid; grid-template-columns: 1.35fr .65fr; gap: 2rem; align-items: center;
+    background: var(--ph-brass); color: #fff; padding: 2.4rem 2.6rem;
+}
+.ph-svc-feature h3 { font-family: var(--ph-display); color: #fff; font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 .6rem; }
+.ph-svc-feature p { color: rgba(255,255,255,.82); margin: 0; max-width: 44rem; }
+.ph-svc-feature .price { font-family: var(--ph-display); font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1; color: #fff; }
+.ph-svc-feature .price small { display: block; font-family: var(--ph-body); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-top: .55rem; }
+
+.ph-svc-book { background: var(--ph-ink); color: #fff; padding: 2rem; }
+.ph-svc-book h2, .ph-svc-book h3 { color: #fff; }
+.ph-svc-book p { color: rgba(255,255,255,.68); }
+.ph-svc-book .ph-svc-fact { display: flex; justify-content: space-between; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: .9rem; }
+.ph-svc-book .ph-svc-fact:last-of-type { border-bottom: 0; }
+.ph-svc-book .ph-svc-fact span:last-child { color: #fff; font-weight: 600; text-align: right; }
+
+.ph-svc-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .65rem; }
+.ph-svc-list li { position: relative; padding-left: 1.55rem; line-height: 1.55; }
+.ph-svc-list li:before { content: "\f00c"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; top: .1rem; color: var(--ph-brass); font-size: .8rem; }
+
+.ph-svc-price { display: inline-flex; align-items: baseline; gap: .55rem; background: rgba(33,127,53,.07); border-left: 3px solid var(--ph-brass); padding: .7rem 1rem; margin: 0 0 1.4rem; }
+.ph-svc-price strong { font-family: var(--ph-display); font-size: 1.5rem; color: var(--ph-brass); line-height: 1; }
+.ph-svc-price span { font-size: .78rem; color: var(--ph-muted); }
+
+.ph-svc-crumb { font-size: .78rem; letter-spacing: .04em; color: var(--ph-muted); margin-bottom: 1.5rem; }
+.ph-svc-crumb a { color: var(--ph-muted); text-decoration: none; }
+.ph-svc-crumb a:hover { color: var(--ph-brass); }
+
+@media (max-width: 1199.98px) {
+    .ph-svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 991.98px) {
+    .ph-svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ph-svc-feature { grid-template-columns: 1fr; padding: 2rem; }
+}
+@media (max-width: 575.98px) {
+    .ph-svc-grid { grid-template-columns: 1fr; }
+    .ph-svc-card { padding: 1.6rem; }
+    .ph-svc-feature { padding: 1.6rem; }
+}
+
+/* Nine nav items need a little air at laptop widths. */
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .ph-nav { gap: .95rem; }
+    .ph-nav a { font-size: .72rem; letter-spacing: .1em; }
+}
+
+/* Keep the header on one line between 1200 and 1400. */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+    .ph-nav { gap: .85rem; }
+    .ph-nav a { font-size: .7rem; letter-spacing: .08em; }
+    .ph-bar .btn { white-space: nowrap; }
+}
+
+/* Leave the fixed contact rail a clear gutter on wide screens. */
+@media (min-width: 1200px) {
+    #page-main > .ph-sec > .container { padding-left: 3.5rem; padding-right: 4.5rem; }
+    .ph-footer .container { padding-right: 4.5rem; }
+}
+
+@media (max-width: 767.98px) {
+    #page-main > .ph-sec > .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .ph-footer .container { padding-left: 1.25rem; padding-right: 1.25rem; }
+}
+
+@media (max-width: 767.98px) {
+    #hero-wrap .hero-caption { padding-left: 1rem; padding-right: 1rem; }
+    #hero-wrap .hero-caption h1 span { font-size: .66rem !important; letter-spacing: .1em; line-height: 1.5; }
+}
+
+/* Compact opening-hours rows inside service sidebars. */
+.ph-svc-book .row.g-3 { margin-left: 0; margin-right: 0; --bs-gutter-x: 0; --bs-gutter-y: .35rem; }
+.ph-svc-book .row.g-3 > [class*="col-"] { padding-left: 0; padding-right: 0; }
