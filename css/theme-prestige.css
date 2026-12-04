@@ -1000,3 +1000,8 @@ a.reset-btn,
     .ph-bar .ph-phone.d-lg-none { display: none !important; }
     .ph-bar .logo { margin: 0 auto; }
 }
+
+@media (max-width: 575.98px) {
+    .ph-bar .logo { margin: 0 0 0 .5rem; min-width: 0; flex: 1 1 auto; overflow: hidden; }
+    .ph-bar .logo img { height: 32px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
+}
