@@ -1005,3 +1005,6 @@ a.reset-btn,
     .ph-bar .logo { margin: 0 0 0 .5rem; min-width: 0; flex: 1 1 auto; overflow: hidden; }
     .ph-bar .logo img { height: 32px; max-width: 100%; width: auto; object-fit: contain; object-position: left center; }
 }
+
+/* Reviews are published in full - never clamp or scroll a customer's words. */
+#reviews-grid .reviewComment { display: block; overflow: visible; -webkit-line-clamp: unset; line-clamp: unset; }
