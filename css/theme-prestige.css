@@ -32,6 +32,7 @@
     --ph-line-dark: rgba(255, 255, 255, .14);
     --ph-brass: #217f35;
     --ph-brass-lt: #2f9a47;
+    --ph-gold: #d9a520;
     --ph-text: #23232b;
     --ph-muted: #6f6b64;
     --ph-display: "Playfair", Georgia, "Times New Roman", serif;
@@ -1011,3 +1012,47 @@ a.reset-btn,
 
 /* Keep the review columns clear of the fixed contact rail on wide screens. */
 #reviews-grid { max-width: 1100px; margin-inline: auto; }
+
+/* --- Footer hours: compact rows, gold Open now badge --------------------- */
+.ph-footer .ph-hours li {
+    padding: .26rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+    font-size: .84rem;
+    line-height: 1.35;
+}
+.ph-footer .ph-hours li:last-child { border-bottom: 0; }
+.ph-footer .ph-hours li span:first-child { color: rgba(255, 255, 255, .58); }
+.ph-footer .ph-hours li span:last-child { color: #fff; }
+.ph-footer .ph-hours li.is-today { color: #fff; }
+.ph-footer .ph-badge-open {
+    background: var(--ph-gold);
+    color: #1d1d1b;
+    padding: .34rem .7rem;
+    font-size: .66rem;
+    letter-spacing: .12em;
+}
+.ph-footer .ph-badge-open .d { background: #1d1d1b; }
+.ph-footer .ph-badge-open.is-closed { background: #b3261e; color: #fff; }
+.ph-footer .ph-badge-open.is-closed .d { background: #fff; }
+
+/* The hours rows are Bootstrap rows; kill the gutter so day and time stay on one line. */
+.ph-footer .ph-hours { max-width: 320px; }
+.ph-footer .ph-hours li {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0;
+    margin: 0;
+    padding: .26rem 0;
+}
+.ph-footer .ph-hours li > [class*="col-"] { width: 50%; padding: 0; }
+.ph-footer .ph-hours .day { color: rgba(255, 255, 255, .6); opacity: 1 !important; }
+.ph-footer .ph-hours .time { color: #fff; }
+.ph-footer .ph-hours li.is-today .day,
+.ph-footer .ph-hours li.is-today .time { color: #fff; }
+
+.ph-footer .ph-hours li { border-bottom: 0; }
+
+/* CTA band: keep the copy off the viewport edge and legible on photography. */
+.ph-cta-band .inner .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+.ph-cta-band .ph-eyebrow { color: #c8eccd; }
+.ph-cta-band .ph-eyebrow:before { background: #c8eccd; }
