@@ -115,8 +115,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (banner) {
         banner.style.display = 'none';
-        if (!localStorage.getItem('consentMode')
-            && !new URLSearchParams(location.search).has('nosplash')) banner.style.display = '';
+        if (!localStorage.getItem('consentMode')) banner.style.display = '';
     }
     var acceptAll = document.getElementById('accept-all-cookies');
     if (acceptAll) {
@@ -345,7 +344,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // with something a customer can act on.
     (function () {
         var BAD = /API URL|Status Code|Failed to authenticate|your system administrator|Code:\s*\d{5,}/i;
-        var PHONE = '01423 561 782', TEL = '01423561782';
+        var PHONE = '01423 561782', TEL = '+441423561782';
         function scrub(el) {
             if (!el) return;
             var text = el.innerText || '';
@@ -367,4 +366,3 @@ document.addEventListener('DOMContentLoaded', function() {
             setTimeout(function () { scrub(el); }, 15000);
         });
     })();
-

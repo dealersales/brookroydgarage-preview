@@ -1,0 +1,36 @@
+# Brookroyd Garage
+
+> Brookroyd Garage is an independent used car dealer in Harrogate, North Yorkshire. We can arrange finance through a panel of lenders, subject to status, and welcome part exchange.
+
+Based at Otley Road, Killinghall, Harrogate, HG3 2DN, we also buy cars outright and part-exchange. Finance is arranged through a panel of lenders, and we are a credit broker, not a lender. We run our own MOT and service centre.
+
+## Key pages
+
+- [Home](https://dealersales.github.io/brookroydgarage-preview/): current stock overview, latest arrivals and highlights
+- [Stock](https://dealersales.github.io/brookroydgarage-preview/stock.html): filter used cars by make, model, body type, fuel, price and mileage
+- [Sell your car](https://dealersales.github.io/brookroydgarage-preview/sell-your-car.html): sell or part-exchange your car
+- [Warranty](https://dealersales.github.io/brookroydgarage-preview/warranty.html): what cover comes with the car, confirmed before you buy
+- [Reviews](https://dealersales.github.io/brookroydgarage-preview/reviews.html): verified customer reviews
+- [About us](https://dealersales.github.io/brookroydgarage-preview/about-us.html): independent dealer serving Harrogate, North Yorkshire
+- [Contact](https://dealersales.github.io/brookroydgarage-preview/contact.html): call 01423 561782 or visit our Harrogate showroom
+- [FAQ](https://dealersales.github.io/brookroydgarage-preview/faq.html): buying, finance, warranty and part exchange questions
+- [Buyers guide](https://dealersales.github.io/brookroydgarage-preview/buyers-guide.html): step-by-step used car buying advice
+- [Privacy policy](https://dealersales.github.io/brookroydgarage-preview/privacy.html)
+- [Complaints policy](https://dealersales.github.io/brookroydgarage-preview/complaints-policy.html)
+
+## Company details
+
+- Name: Brookroyd Garage
+- FCA number: 672586
+- Address: Otley Road, Killinghall, Harrogate, HG3 2DN
+- Phone: 01423 561782
+- Email: brookroydgarage@hotmail.com
+- Opening hours:
+  - Monday: 08:30 - 18:00
+  - Tuesday: 08:30 - 18:00
+  - Wednesday: 08:30 - 18:00
+  - Thursday: 08:30 - 18:00
+  - Friday: 08:30 - 18:00
+  - Saturday: 09:00 - 16:00
+  - Sunday: Closed
+- Viewing: by appointment only
