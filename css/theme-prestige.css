@@ -179,6 +179,19 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
     box-shadow: none !important;
 }
 
+/* The compiled sheet leaves breadcrumbs and Swiper arrows in the old red.
+   Both are theme green here, not a separate accent. */
+.breadcrumb-item.active,
+.breadcrumb-item a:hover,
+.breadcrumb-item a:focus { color: var(--ph-brass); }
+:root { --swiper-theme-color: var(--ph-brass) !important; }
+#Images .swiper-button-next,
+#Images .swiper-button-prev { background-color: var(--ph-brass); }
+#Images .swiper-button-next:hover,
+#Images .swiper-button-next:focus,
+#Images .swiper-button-prev:hover,
+#Images .swiper-button-prev:focus { background-color: var(--ph-brass-lt); }
+
 .btn-outline-light {
     border-color: rgba(255, 255, 255, .55);
     color: #fff;
