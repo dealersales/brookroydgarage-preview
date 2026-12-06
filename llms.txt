@@ -6,13 +6,13 @@ Based at Otley Road, Killinghall, Harrogate, HG3 2DN, we also buy cars outright 
 
 ## Key pages
 
-- [Home](https://dealersales.github.io/brookroydgarage-preview/): current stock overview, latest arrivals and highlights
+- [Home](https://dealersales.github.io/brookroydgarage-preview/index.html): current stock overview, latest arrivals and highlights
 - [Stock](https://dealersales.github.io/brookroydgarage-preview/stock.html): filter used cars by make, model, body type, fuel, price and mileage
 - [Sell your car](https://dealersales.github.io/brookroydgarage-preview/sell-your-car.html): sell or part-exchange your car
 - [Warranty](https://dealersales.github.io/brookroydgarage-preview/warranty.html): what cover comes with the car, confirmed before you buy
 - [Servicing & MOT](https://dealersales.github.io/brookroydgarage-preview/servicing.html): interim and full servicing, Class 4 MOT, air conditioning, diagnostics, brakes and tyres, all makes
-- [Škoda & VW Group servicing](https://dealersales.github.io/brookroydgarage-preview/servicing/vag-servicing): Škoda, Volkswagen, Audi, SEAT and CUPRA specialists — servicing, diagnostics, DSG, timing chains and electrical repairs, ODIS and ErWin
-- [Jaguar & Land Rover servicing](https://dealersales.github.io/brookroydgarage-preview/servicing/jlr-servicing): JLR Master Technician, TOPIx Cloud and SDD diagnostics, service history recorded on TOPIx, EV and hybrid qualified
+- [Škoda & VW Group servicing](https://dealersales.github.io/brookroydgarage-preview/servicing-vag-servicing.html): Škoda, Volkswagen, Audi, SEAT and CUPRA specialists — servicing, diagnostics, DSG, timing chains and electrical repairs, ODIS and ErWin
+- [Jaguar & Land Rover servicing](https://dealersales.github.io/brookroydgarage-preview/servicing-jlr-servicing.html): JLR Master Technician, TOPIx Cloud and SDD diagnostics, service history recorded on TOPIx, EV and hybrid qualified
 - [Book a service or MOT](https://dealersales.github.io/brookroydgarage-preview/book-a-service.html): request a workshop slot
 - [Reviews](https://dealersales.github.io/brookroydgarage-preview/reviews.html): verified customer reviews
 - [About us](https://dealersales.github.io/brookroydgarage-preview/about-us.html): independent dealer serving Harrogate, North Yorkshire
