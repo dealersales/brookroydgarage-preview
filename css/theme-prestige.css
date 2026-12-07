@@ -557,9 +557,9 @@ p a, .prose a { text-decoration: underline; text-underline-offset: 3px; }
 .vehicle .sl-btns .btn-finance {
     background: #fff;
     border: 1px solid var(--ph-line);
-    color: var(--ph-ink);
+    color: var(--ph-ink) !important;
 }
-.vehicle .sl-btns .btn-finance:hover { border-color: var(--ph-ink); color: var(--ph-ink); }
+.vehicle .sl-btns .btn-finance:hover { border-color: var(--ph-ink); color: var(--ph-ink) !important; }
 
 /* --- Body-type / category tiles ------------------------------------------ */
 .ph-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--ph-line-dark); }
